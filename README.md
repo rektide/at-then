@@ -1,5 +1,7 @@
 # at-then
 
+> Promise-based one-shot waits for matching AT Protocol records from Jetstream.
+
 Wait for one matching AT Protocol record from Jetstream, then stop.
 
 `at-then` is a one-shot promise API over the AT Protocol firehose. You give it Jetstream pushdown filters plus a local predicate. It opens a Jetstream subscription, waits until a matching record arrives, resolves with that event, and closes the stream.
